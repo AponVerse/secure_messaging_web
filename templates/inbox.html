@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Inbox for {{ user }}</h2>
+  {% if messages %}
+    <table>
+      <tr><th>ID</th><th>From</th><th>At (UTC)</th><th>Action</th></tr>
+      {% for m in messages %}
+      <tr>
+        <td>{{ m[0] }}</td>
+        <td>{{ m[1] }}</td>
+        <td>{{ m[2] }}</td>
+        <td><a href="{{ url_for('read', msg_id=m[0]) }}">Read</a></td>
+      </tr>
+      {% endfor %}
+    </table>
+  {% else %}
+    <p>No messages yet.</p>
+  {% endif %}
+{% endblock %}

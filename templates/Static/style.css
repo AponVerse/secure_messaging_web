@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; max-width:900px; margin: 0 auto; padding: 10px; }
+header { display:flex; justify-content:space-between; align-items:center; }
+nav a { margin: 0 8px; }
+.flashes { list-style:none; padding:0; }
+.flashes li { padding:6px; margin:6px 0; border-radius:4px; }
+.flashes li.success { background:#d4edda; }
+.flashes li.error { background:#f8d7da; }
+.message-box { background:#f7f7f7; padding:10px; border-radius:6px; }
+table { width:100%; border-collapse: collapse; }
+table th, table td { border:1px solid #ddd; padding:6px; }

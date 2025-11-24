@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Send Message</h2>
+  <form method="post">
+    <label>To (username): <input name="receiver" required></label><br>
+    <label>Message:<br>
+      <textarea name="message" rows="6" cols="60" required></textarea>
+    </label><br>
+    <button type="submit">Send</button>
+  </form>
+{% endblock %}

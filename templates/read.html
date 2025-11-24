@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Message</h2>
+  <p><strong>From:</strong> {{ sender }}</p>
+  <p><strong>At (UTC):</strong> {{ timestamp }}</p>
+  <div class="message-box">
+    <pre>{{ plaintext }}</pre>
+  </div>
+{% endblock %}
